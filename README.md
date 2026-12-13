@@ -15,7 +15,15 @@ The robot fits in 200mm x 300mm area with it height going upto 70mm. It consists
 ## Assembly & Building
 Go to Onshape To veiw the Assembly of the robot.
 <img width="2122" height="1202" alt="image" src="https://github.com/user-attachments/assets/1f9ef05f-2a7e-4ffc-8efd-6a6e61cf7c5b" />
-the Brakcets, wheel rims, moulds and chasis are in the 'to print' part studio. For the wheels specifically, print the rims and the moulds of the desired wheel diameter and width. Put the rim inside the mould and pour some liquid silicon into the mould. Let the silicon set and stick to the rim. do this for all four wheels. Screw on the motors to the chasis using the brackets as shown below. Once thats done, screw on standoffs and attach the second layer of chassis through it. Solder and place the pcb on top of the second layer along with the cell holder. Screw in the motor wires into the motor terminals of the pcb and join the batteries to the PCB. Upload the code to the esp32 and download an RC Car controller app from the playstore. Connect the sumo car to your phone via bluetooth to control it. It should move when the buttons are pressed on the app. 
+the Brakcets, wheel rims, moulds and chasis are in the 'to print' part studio. For the wheels specifically, print the rims and the moulds of the desired wheel diameter and width. Put the rim inside the mould and pour some liquid silicon into the mould. Let the silicon set and stick to the rim. do this for all four wheels. Screw on the motors to the chasis using the brackets as shown below. Once thats done, screw on standoffs and attach the second layer of chassis through it. Solder and place the pcb on top of the second layer along with the cell holder. Screw in the motor wires into the motor terminals of the pcb and join the batteries to the PCB. Upload the code to the esp32 and download an RC Car controller app from the playstore. Connect the sumo car to your phone via bluetooth to control it. It should move when the buttons are pressed on the app. If you need to connect extra sensors, you can use the two connector pin sockets which connect to the esp's GPIO pins. I will not be using that optionality for this project.
+
+
+## PCB 
+<img width="1844" height="1704" alt="image" src="https://github.com/user-attachments/assets/dd328323-b679-4a99-a443-2f6adab25f1e" />
+<img width="1844" height="1704" alt="image" src="https://github.com/user-attachments/assets/a122fda0-2528-44d2-a115-de8f1adc7334" />
+
+## Schematics
+<img width="2346" height="1640" alt="image" src="https://github.com/user-attachments/assets/d887b606-a320-45ec-9e19-5537f598896a" />
 
 
 
